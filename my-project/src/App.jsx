@@ -7,8 +7,6 @@ import ContactUs from './Components/ContactUs'
 import ProjectLearning from './Components/ProjectLearning'
 import PlacementAssistance from './Components/PlacementAssistance'
 
-
-
 const App = () => {
   return (
     <div>
